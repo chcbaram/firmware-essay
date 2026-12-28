@@ -16,7 +16,7 @@
 
 규칙을 적어 보면 네 줄이다. `d`는 지금 깊이이고 `peak`는 방향이 바뀌기 전에 가장 멀리 간 자리다.
 
-```
+```text
 눌린 동안   peak = 가장 깊었던 지점
             peak - d 가 해제 거리를 넘으면  ->  뗀 것
 떼진 동안   peak = 가장 얕았던 지점
@@ -41,7 +41,7 @@
 
 처음 만든 코드에서는 키를 바닥까지 눌렀다가 떼면 같은 글자가 이렇게 쏟아졌다.
 
-```
+```text
 ffffffffffffffffffffffffjjjjjjkkkkkkddddddssssssccccc
 ```
 

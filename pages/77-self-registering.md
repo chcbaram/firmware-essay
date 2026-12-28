@@ -33,7 +33,7 @@ MODULE_DEF(log)
 
 배치도에는 그 이름표가 붙은 것을 한자리에 모으라고 적는다([링커 스크립트 조각](https://github.com/chcbaram/mono42/blob/2e414af0c05cbde737302ba7cd854a408ce7fc0e/firmware/mono42-fw/src/bsp/ldscript/section_extra_post_text.incl)에서 중요한 줄만 옮겼다).
 
-```
+```text
 _smodule = .;
 KEEP (*(.module))
 _emodule = .;
